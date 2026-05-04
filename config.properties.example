@@ -1,0 +1,7 @@
+# CONFIGURACIÓN DE BASE DE DATOS LOCAL
+# Si desea usar un archivo externo, renombre este archivo a 'config.properties'
+# y ajuste los valores. Actualmente el sistema usa los valores en Conexion.java.
+
+db.user=root
+db.password=admin
+db.url=jdbc:mysql://localhost:3306/GestionFuncionarios

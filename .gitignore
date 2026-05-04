@@ -1,0 +1,5 @@
+/nbproject/private/
+/build/
+/dist/
+# Ignorar archivo de configuración real
+config.properties
