@@ -1,5 +1,5 @@
 # Sistema de Gestión de Funcionarios (Java & MySQL)
-##Realizado por: Angela Alean
+## Realizado por: Angela Alean
 
 Este proyecto es una aplicación de escritorio desarrollada en Java para la gestión de funcionarios, utilizando una arquitectura de capas con el patrón **DAO (Data Access Object)** y una base de datos relacional **MySQL**.
 
